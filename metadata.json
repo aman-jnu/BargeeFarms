@@ -1,0 +1,8 @@
+
+{
+  "name": "BargeeFarms - Agritech Solutions",
+  "description": "A comprehensive platform for BargeeFarms, connecting farmers directly with businesses. Features dedicated dashboards for farmers and businesses for order tracking and management, and an integrated map to locate and rent cold storage facilities.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
